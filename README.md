@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi there 👋, I'm [BakuVuong]
+Student at UIT (University of Information Technology)
 
-<!--
-**BakuVuong/BakuVuong** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🔭 I’m currently studying **Introduction to Computing**
+- 🌱 I’m currently learning **C++, Python (Basic)**
+- 📚 I’m interested in **Artificial Intelligence & Software Engineering**
+- 📫 Contact me: **[baovuong126@gmail.com]**
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Languages & Tools
+<p align="left">
+  <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white"/> 
+  <img src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=flat&logo=visual-studio-code&logoColor=white"/> 
+  <img src="https://img.shields.io/badge/English-Reading-red?style=flat"/>
+</p>
